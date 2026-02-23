@@ -1,6 +1,6 @@
 # findParts2DArrayExcel
 
-Using panas find a part number from one Excel file to parse a second Excel file where the data exists in Rows and Columns.  
+Using pandas in python to find a part number from one Excel file to parse a second Excel file where the data exists in Rows and Columns.  
 
 
 
